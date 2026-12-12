@@ -1,8 +1,8 @@
-// The wallet, one day after payday, doing the accounting nobody asked it to do out loud.
+// The wallet, one day after payday, v2: the tickets stay, the rent enters the chat.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Payday was yesterday. Today we own two Billy Joel tickets and the right to park a 23-minute walk from Billy Joel.";
+  "The day after payday, my wallet held two Billy Joel tickets and a prayer he'd play \u201cMovin' Out\u201d before my landlord did.";
 
 function place(destination: string): void {
   writeFileSync(destination, line + "\n", "utf8");

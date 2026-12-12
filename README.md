@@ -1,6 +1,6 @@
 # Your Wallet the Day After Payday: One Honest Line
 
-One honest line from a wallet the day after payday, written to /output/entry.txt by main.ts.
+One honest line from a wallet the day after payday: two Billy Joel tickets and a prayer about the landlord. Written to /output/entry.txt by main.ts.
 
 Submitted to the make.fun bounty [u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22).
 
